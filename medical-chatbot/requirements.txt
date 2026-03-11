@@ -1,0 +1,15 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-google-genai
+groq
+streamlit
+requests
+python-multipart
+pillow
+opencv-python
+python-dotenv
+pydantic
+crewai
+crewai[tools]
